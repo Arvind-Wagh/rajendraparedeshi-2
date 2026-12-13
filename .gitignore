@@ -1,0 +1,7 @@
+/reference-assets/
+/reference-screenshots/
+/comparison-screenshots/
+/.chrome-profile/
+/responsive-screenshots/
+/node_modules/
+*.zip
